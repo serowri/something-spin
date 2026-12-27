@@ -4,4 +4,4 @@ Motivated by https://youtu.be/p09i_hoFdd0 .
 
 Note: Need to change font aspect ratio 1:1.  
 
-![Spin Cube](https://github.com/user-attachments/assets/bc7d4521-7e38-4371-9ee8-abcbe2b2821d)
+<img width="800" height="507" alt="Spin-Cube" src="https://github.com/user-attachments/assets/e173770c-c4d7-4248-bdfe-bb74be7755f4" />
